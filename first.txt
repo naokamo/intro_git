@@ -1,0 +1,6 @@
+Gitの練習をしてきます
+.git add
+.git commit
+.git commit -v
+.git commit -m "message"
+.git rm
